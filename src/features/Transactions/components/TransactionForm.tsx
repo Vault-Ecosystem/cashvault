@@ -358,6 +358,7 @@ const TransactionForm = ({
             {/* Type */}
 
             <Select
+                id="transaction-type"
                 label="Type"
                 options={TRANSACTION_TYPES}
                 className="mb-0"
@@ -378,6 +379,7 @@ const TransactionForm = ({
             {formData.type === "transfer" ? (
                 <>
                     <Input
+                        id="transaction-transfer-amount"
                         label="Amount"
                         placeholder="Enter transfer amount"
                         className="mb-0"
@@ -397,6 +399,7 @@ const TransactionForm = ({
                     <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
 
                         <Select
+                            id="transaction-from-wallet"
                             label="From Wallet"
                             options={walletOptions}
                             className="mb-0"
@@ -411,6 +414,7 @@ const TransactionForm = ({
                         />
 
                         <Select
+                            id="transaction-to-wallet"
                             label="To Wallet"
                             options={
                                 destinationWalletOptions
@@ -441,6 +445,7 @@ const TransactionForm = ({
                     )}
 
                     <Input
+                        id="transaction-transfer-description"
                         label="Description (Optional)"
                         placeholder="Enter transfer description"
                         className="mb-0"
@@ -465,6 +470,7 @@ const TransactionForm = ({
                     <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
 
                         <Input
+                            id="transaction-title"
                             label="Title"
                             placeholder="Enter transaction title"
                             className="mb-0"
@@ -479,6 +485,7 @@ const TransactionForm = ({
                         />
 
                         <Input
+                            id="transaction-amount"
                             label="Amount"
                             placeholder="Enter transaction amount"
                             className="mb-0"
@@ -498,6 +505,7 @@ const TransactionForm = ({
                     </div>
 
                     <Input
+                        id="transaction-description"
                         label="Description (Optional)"
                         placeholder="Enter transaction description"
                         className="mb-0"
@@ -516,6 +524,7 @@ const TransactionForm = ({
                     <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
 
                         <Select
+                            id="transaction-category"
                             label="Category"
                             options={
                                 categoryOptions
@@ -534,6 +543,7 @@ const TransactionForm = ({
                         />
 
                         <Select
+                            id="transaction-wallet"
                             label="Wallet"
                             options={walletOptions}
                             className="mb-0"
