@@ -94,7 +94,7 @@ describe("CategoryProvider", () => {
       return vi.fn();
     });
 
-    const { result } = renderHook(() => useCategory(), { wrapper });
+    // const { result } = renderHook(() => useCategory(), { wrapper });
     await waitFor(() => expect(mocks.writeBatch).toHaveBeenCalledWith({}));
     expect(batchSet).toHaveBeenCalled();
     expect(batchCommit).toHaveBeenCalled();
