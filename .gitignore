@@ -27,3 +27,5 @@ release
 /Map.txt
 /LandingPage.tsx
 coverage/
+cashvault.wiki/
+*.env.example
