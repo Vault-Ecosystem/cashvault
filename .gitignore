@@ -28,3 +28,4 @@ release
 /LandingPage.tsx
 coverage/
 cashvault.wiki/
+*.env.example
