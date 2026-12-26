@@ -77,12 +77,14 @@ const WalletForm = ({ onSubmit, wallet }: WalletFormProps) => {
     return (
         <form className="space-y-4" onSubmit={handleSubmit}>
             <Input
+                id="wallet-name"
                 label="Name"
                 value={formData.name}
                 onChange={(e) => handleChange("name", e.target.value)}
                 errorMessage={errors.errorName}
             />
             <Input
+                id="wallet-balance"
                 label="Balance"
                 type="number"
                 value={formData.balance}
@@ -90,12 +92,14 @@ const WalletForm = ({ onSubmit, wallet }: WalletFormProps) => {
                 errorMessage={errors.errorBalance}
             />
             <Select
+                id="wallet-currency"
                 label="Currency"
                 value={formData.currency}
                 onChange={(e) => handleChange("currency", e.target.value)}
                 options={CURRENCIES}
             />
             <Select
+                id="wallet-type"
                 label="Wallet Type"
                 value={formData.type}
                 onChange={(e) => handleChange("type", e.target.value)}
