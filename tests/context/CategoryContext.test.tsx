@@ -85,20 +85,28 @@ describe("CategoryProvider", () => {
     expect(mocks.deleteDoc).toHaveBeenCalledWith({ path: "users/u1/categories/food" });
   });
 
-  it("creates default categories for an empty collection", async () => {
+it("creates default categories for an empty collection", async () => {
     const batchSet = vi.fn();
     const batchCommit = vi.fn().mockResolvedValue(undefined);
-    mocks.writeBatch.mockReturnValue({ set: batchSet, commit: batchCommit });
-    mocks.onSnapshot.mockImplementation((_ref, next) => {
-      next({ empty: true, docs: [] });
-      return vi.fn();
+
+    mocks.writeBatch.mockReturnValue({
+        set: batchSet,
+        commit: batchCommit,
     });
 
-    // const { result } = renderHook(() => useCategory(), { wrapper });
-    await waitFor(() => expect(mocks.writeBatch).toHaveBeenCalledWith({}));
-    expect(batchSet).toHaveBeenCalled();
-    expect(batchCommit).toHaveBeenCalled();
-  });
+    mocks.onSnapshot.mockImplementation((_ref, next) => {
+        next({ empty: true, docs: [] });
+        return vi.fn();
+    });
+
+    renderHook(() => useCategory(), { wrapper });
+
+    await waitFor(() => {
+        expect(mocks.writeBatch).toHaveBeenCalledWith({});
+        expect(batchSet).toHaveBeenCalled();
+        expect(batchCommit).toHaveBeenCalled();
+    });
+});
 
   it("clears state and rejects writes without authentication", async () => {
     mocks.currentUser = null;
