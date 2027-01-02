@@ -1,3 +1,5 @@
+[Firebase]: https://console.firebase.google.com/
+
 # Contributing to CashVault
 
 Thank you for your interest in contributing to CashVault.
@@ -31,6 +33,18 @@ For substantial changes, open an Issue or Discussion first so the scope can be d
 1. Fork the repository.
 2. Clone your fork.
 3. Create a focused branch from the repository's current default branch.
+<br>
+***
+### How To Get Started?
+- Follow these steps.
+    - After forking the repository, open [**Firebase Console**][Firebase]
+    - Sign in if you're not and create a new project.
+    - Create a web app.
+    - Paste the firebase app details into the `.env.example` file then rename it to `.env`
+    - Done, now follow the steps bellow.
+<br>
+***
+
 4. Install dependencies using the package manager and lockfile already used by the project.
 5. Make the smallest coherent change that solves the problem.
 6. Run the relevant checks available in the project, including tests and lint/build checks where applicable.

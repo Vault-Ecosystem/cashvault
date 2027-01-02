@@ -282,11 +282,10 @@ Existing desktop users will automatically receive the update in the background o
 ## 🗺️ Roadmap
 
 - [ ] Budget management, monthly budgets & spending limits
-- [ ] Recurring & scheduled transactions
 - [ ] Advanced transaction editing & attachments
 - [ ] Detailed financial analytics, wallet performance & income/expense trends
-- [ ] CSV export & financial statement generation
-- [ ] Budget alerts, spending notifications & financial reminders
+- [x] CSV export & financial statement generation
+- [ ] financial reminders
 - [ ] AI-powered financial insights & recommendations
 - [ ] Multi-currency improvements, Arabic language support & improved offline capabilities
 
@@ -294,11 +293,7 @@ Existing desktop users will automatically receive the update in the background o
 
 ## 🤝 Contributing
 
-1. Fork the repository.
-2. Create a feature branch: `git checkout -b feature/my-feature`
-3. Commit your changes using conventional commits (`feat:`, `fix:`, `refactor:`, `style:`, `docs:`, `chore:`).
-4. Push the branch: `git push origin feature/my-feature`
-5. Open a Pull Request.
+Visit [Contributing.md](CONTRIBUTING.md)
 
 ---
 
